@@ -439,3 +439,23 @@ async function addTask() {
     priority: prioEl ? prioEl.value : 'medium',
     startDate: startEl ? startEl.value : null,
     endDate
+
+        const menuBtn = $('menuBtn');
+  const overlay = $('sidebarOverlay');
+  if (menuBtn && overlay) {
+    menuBtn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const sb = document.querySelector('.sidebar');
+      if (sb) sb.classList.toggle('open');
+      overlay.classList.toggle('active');
+    });
+    overlay.addEventListener('click', function() {
+      const sb = document.querySelector('.sidebar');
+      if (sb) sb.classList.remove('open');
+      overlay.classList.remove('active');
+    });
+  }
+  checkSession();
+  render();
+  setInterval(function(){ checkAndNotifyDueTasks(); }, 60000);
+});
