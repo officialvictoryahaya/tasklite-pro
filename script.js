@@ -19,28 +19,6 @@ const SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY;
 
 
 
-// ============================================
-// TASKLITE PRO - REPAIRED v106
-// FIXED: Created email always sends, no login spam
-// ============================================
-
-if (typeof window.SUPABASE_URL === 'undefined') {
-  window.SUPABASE_URL = 'https://zfclurscqotfeekcvhey.supabase.co';
-}
-
-if (typeof window.SUPABASE_ANON_KEY === 'undefined') {
-  window.SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.[STRIPPED 127 bytes].yW_i3DD7-mw2p1WmsDIJfw8Uk82dRX_p95F5k5hWy1E';
-}
-
-const SUPABASE_URL = window.SUPABASE_URL;
-const SUPABASE_ANON_KEY = window.SUPABASE_ANON_KEY;
-
-
-
-
-
-
-
 
 
 if (!window.supabaseClient) {
